@@ -1,0 +1,30 @@
+[tool.black]
+line-length = 88
+target-version = ['py310']
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.pylint.messages_control]
+disable = [
+    "C0111",  # missing-docstring
+    "C0114",  # missing-module-docstring
+    "C0115",  # missing-class-docstring
+    "C0116",  # missing-function-docstring
+    "W0212",  # protected-access
+]
+
+[tool.pylint.format]
+max-line-length = 88
+
+[tool.pylint.design]
+# Ajustes para proyectos pequeños
+max-args = 7
+max-attributes = 10
+max-locals = 15

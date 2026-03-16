@@ -1,0 +1,34 @@
+[MASTER]
+# Especificar la versión de Python
+python-version = 3.10
+
+# Añadir ficheros o directorios a ignorar
+ignore-paths = []
+ignore-patterns = (?:tests/.*)?,(?:.*_pb2.py)
+
+[MESSAGES CONTROL]
+disable = 
+    C0111,  # missing-docstring
+    C0114,  # missing-module-docstring
+    C0115,  # missing-class-docstring
+    C0116,  # missing-function-docstring
+    W0212,  # protected-access
+    R0913,  # too-many-arguments
+    R0914,  # too-many-locals
+
+[FORMAT]
+max-line-length = 88
+max-attributes = 10
+max-arguments = 7
+
+[LOGGING]
+logging-format-style = new
+
+[BASIC]
+good-names = i,j,k,ex,Run,_,app
+
+[DESIGN]
+max-args = 7
+max-locals = 15
+max-branches = 12
+max-statements = 50
